@@ -2,6 +2,7 @@
 
 | Date       | Repository     | Title                                                                                                |
 | ---------- | -------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-12-07 | app                  | feat: 5313 rust binary analysis ..140.             |
 | 2026-12-07 | webui                | fix: feature counts not rendering ..441.           |
 | 2026-12-01 | webui                | feat: bulk tags and expedite ..419.                |
 | 2026-12-01 | webui                | feat: Update settings page ..436.                  |
