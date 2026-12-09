@@ -2,6 +2,7 @@
 
 | Date       | Repository     | Title                                                                                                |
 | ---------- | -------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-12-09 | dispatcher           | Fix HTTP status reporting in REST API telemetry ..139. |
 | 2026-12-07 | app                  | release azul.13.1.0                                |
 | 2026-12-07 | app                  | release azul.13.1.0.rc1                            |
 | 2026-12-07 | app                  | feat: 5313 rust binary analysis ..140.             |
