@@ -2,6 +2,7 @@
 
 | Date       | Repository         | Title                                                                                |
 | ---------- | ------------------ | ------------------------------------------------------------------------------------ |
+| 2026-12-15 | maco                 | feat: Add support for new Maco fields ..125.       |
 | 2026-12-04 | lief                 | fix: improper  feature value data type ..125.      |
 | 2026-12-04 | lief                 | fix: overly long function names ..126.             |
 | 2026-11-23 | lief                 | fix: PE subsystem parse ..121.                     |
