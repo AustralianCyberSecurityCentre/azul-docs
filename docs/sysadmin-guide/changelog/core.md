@@ -2,6 +2,7 @@
 
 | Date       | Repository     | Title                                                                                                |
 | ---------- | -------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-12-20 | webui                | fix: binary hash lookup parser ..453.              |
 | 2026-12-20 | bedrock              | fix: identify EPUB files as document.epub instead of java.jar ..208. |
 | 2026-12-17 | dispatcher           | feat: add status endpoint ..146.                   |
 | 2026-12-09 | metastore            | feat: remove dead code. Add comments ..93.         |
