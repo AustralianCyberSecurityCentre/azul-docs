@@ -2,6 +2,7 @@
 
 | Date       | Repository     | Title                                                                                                |
 | ---------- | -------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-12-21 | app                  | feat: plugin vpa ..139.                            |
 | 2026-12-20 | bedrock              | feat: add get status ..205.                        |
 | 2026-12-20 | dispatcher           | Recheck old event readers before deleting them ..149. |
 | 2026-12-20 | webui                | fix: binary hash lookup parser ..453.              |
